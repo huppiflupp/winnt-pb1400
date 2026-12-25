@@ -36,7 +36,11 @@ _start:
 	sync
 	isync
 	li 10,0
-	lwz 11,0x4c(4)			/* memory size from boot_infos */
+	lwz 11,0x4c(4)			/* boot_infos: table of (start, size), first start is 0; mac/ puts the size itself here */
+	cmpwi 11,0
+	bne 3f
+	lwz 11,0x50(4)
+3:
 	srwi 12,11,20
 	cmplwi 12,16
 	blt 0f
@@ -47,6 +51,24 @@ _start:
 	li 6,4
 	stb 6,0x12(5)
 	eieio
+	/* clear the screen, it still shows the boot menu in another pixel format */
+	lwz 5,0x30(4)
+	lis 6,960000/32@h
+	ori 6,6,960000/32@l
+	mtctr 6
+4:	li 6,0
+	stw 6,0(5)
+	stw 6,4(5)
+	stw 6,8(5)
+	stw 6,12(5)
+	stw 6,16(5)
+	stw 6,20(5)
+	stw 6,24(5)
+	stw 6,28(5)
+	dcbf 0,5
+	addi 5,5,32
+	bdnz 4b
+	sync
 	/* all exceptions: endless loop, for a big- and a little-endian CPU */
 	li 6,0x20
 	mtctr 6

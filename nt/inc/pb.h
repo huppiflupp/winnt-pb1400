@@ -61,4 +61,5 @@ BOOLEAN HalPbCardGone(ULONG Slot);		// looks at the card detect lines
 #ifndef PB_HAL
 extern __declspec(dllimport) volatile ULONG *PbDisk __asm__("HalPbDisk");
 #endif
+void HalPbDiskNote(ULONG Sector, ULONG Count, PVOID Buffer, ULONG Write);	// log for the blue screen (hal/bugcheck.c)
 ULONG HalPbBootDisk(void);			// the disk the firmware started from: channel << 1 | unit; channel 0 internal, 1 bay, 2 slot 0, 3 slot 1

@@ -31,8 +31,9 @@ disks. Have a backup.
 
 ## Known problems on the real machine
 
-- **Blue screens happen.** The latest one, on 25 December 2026, came about an hour after the current disk driver was installed, which
-  had passed its read, write and copy tests. The cause is not known.
+- **Blue screens happen.** The latest one, on 25 December 2026 (STOP 0x1E), came about an hour after the current disk driver was
+  installed, which had passed its read, write and copy tests. The cause is not known. The HAL now adds a diagnosis to the blue screen:
+  registers, the memory read just before the fault, and the last disk requests. A photo of it is the most useful bug report.
 - Once, a 4 KB page of a loaded DLL contained wrong data. We could not reproduce it, and the cause is not known.
 - Programs can stop for up to 3.4 seconds while a lot of network data arrives. Sound with small buffers has gaps then.
 
@@ -90,6 +91,7 @@ We installed NT on a disk image in MAME and moved the result to the PowerBook. T
    - **Internal disk, started from the boot menu:** the variant of the boot menu in
      [rhapsody-pb1400](https://github.com/huppiflupp/rhapsody-pb1400) starts the firmware with key 6. This is how the real machine runs
      it, but the disk was laid out by hand; read "Shared disk" in [docs/PORTING.md](docs/PORTING.md) first.
+     A [graphical boot menu](https://github.com/huppiflupp/netbsd-pb1400/tree/main/bootmenu) can replace it.
 
 Use Windows NT 4.0 only in a network you trust. It has received no security updates for more than 20 years.
 

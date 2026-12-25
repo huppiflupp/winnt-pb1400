@@ -68,7 +68,9 @@ static void Char(UCHAR c) {
 // T clock, D disk requests done, I external interrupts, E too early, W found by the watchdog; if a request takes long: its state from pbide
 extern ULONG HalpIntStat[];
 volatile ULONG HalPbDisk[8];	// written by pbide: requests done, seconds the current one takes, sector, status registers, bytes left, rescues
+void HalpChar(UCHAR c) { Char(c); }
 static void Hex(ULONG v, ULONG n) { while (n--) Char("0123456789ABCDEF"[v >> n * 4 & 15]); }
+void HalpHex(ULONG v, ULONG n) { Hex(v, n); }
 void HalpStatusTick(void) {
 	static ULONG Ticks; ULONG c, r; KIRQL Old;
 	if (++Ticks % 25 || !Owned || !Columns) return;

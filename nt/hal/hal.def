@@ -92,4 +92,5 @@ EXPORTS
     HalPbCardGone
     HalPbBootDisk
     HalPbDisk DATA
+    HalPbDiskNote
     HalSerialPrint

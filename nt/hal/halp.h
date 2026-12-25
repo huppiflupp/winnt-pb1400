@@ -202,3 +202,6 @@ HalpHandleMachineCheck(
   );
 
 void HalpInvalidateDcacheRange(PVOID Start, ULONG Length);
+void HalpChar(UCHAR c);
+void HalpHex(ULONG v, ULONG n);
+void HalpBugCheckInit(void);

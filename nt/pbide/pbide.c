@@ -288,6 +288,7 @@ static void Disk(PEXT e, PSCSI_REQUEST_BLOCK s) {
 	}
 	e->Sector0 = !e->Write && e->d->Shared && !lba;
 	e->Lba = lba; e->Count = n; e->Tries = 0;
+	HalPbDiskNote(lba, n, e->Buf, e->Write);
 	if (!DiskCommand(e, lba, n, e->d->Multi > 1 ? (e->Write ? 0xc5 : 0xc4) : e->Write ? 0x30 : 0x20)) { Fail(e, 4, 0x44); return; }
 	if (e->Write) {
 		UCHAR st; ScsiPortStallExecution(1); WaitNotBusy(e, 8000);	// the disk may have to spin up

@@ -32,6 +32,7 @@ BOOLEAN HalInitSystem(IN ULONG Phase, IN PLOADER_PARAMETER_BLOCK LoaderBlock) {
 	HalpPmuInit();
 	if (!HalpInitializeDisplay1() || !HalpCreateSioStructures()) return FALSE;
 	// atdisk must not look for x86 controllers
+	HalpBugCheckInit();
 	Config = IoGetConfigurationInformation();
 	Config->AtDiskPrimaryAddressClaimed = TRUE;
 	Config->AtDiskSecondaryAddressClaimed = TRUE;
