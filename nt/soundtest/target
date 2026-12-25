@@ -1,0 +1,5 @@
+NAME=soundtest.exe
+LINK="-SUBSYSTEM:WINDOWS,4.0 -ENTRY:Start -BASE:0x400000"
+LIBS="kernel32 user32 winmm"
+CF="-fno-ipa-cp -fno-ipa-sra -fno-partial-inlining"
+KERN=

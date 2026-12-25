@@ -1,0 +1,5 @@
+NAME=rectest.exe
+LINK="-SUBSYSTEM:CONSOLE,4.0 -ENTRY:Entry -BASE:0x400000"
+LIBS="kernel32 user32 gdi32 shell32 advapi32 winmm"
+CF="-fno-ipa-cp -fno-ipa-sra -fno-partial-inlining -fno-tree-loop-distribute-patterns"
+KERN=

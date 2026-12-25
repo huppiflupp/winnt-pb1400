@@ -1,0 +1,95 @@
+LIBRARY HAL
+
+DESCRIPTION 'HAL DLL'
+
+EXPORTS
+    HalAcquireDisplayOwnership
+    HalAdjustResourceList
+    HalAllocateAdapterChannel
+    HalAllocateCommonBuffer
+    HalAllocateCrashDumpRegisters
+    HalAllProcessorsStarted
+    HalAssignSlotResources
+    HalCalibratePerformanceCounter
+    HalDisableSystemInterrupt
+    HalDisplayString
+    HalEnableSystemInterrupt
+    HalFlushCommonBuffer
+    HalFreeCommonBuffer
+    HalGetAdapter
+    HalGetBusData
+    HalGetBusDataByOffset
+    HalGetEnvironmentVariable
+    HalGetInterruptVector
+    HalInitializeProcessor
+    HalInitSystem
+    HalMakeBeep
+    HalProcessorIdle
+    HalQueryDisplayParameters
+    HalQueryRealTimeClock
+    HalReadDmaCounter
+    HalReportResourceUsage
+    HalRequestIpi
+    HalReturnToFirmware
+    HalSetBusData
+    HalSetBusDataByOffset
+    HalSetDisplayParameters
+    HalSetEnvironmentVariable
+    HalSetProfileInterval
+    HalSetRealTimeClock
+    HalSetTimeIncrement
+    HalStartNextProcessor
+    HalStartProfileInterrupt
+    HalStopProfileInterrupt
+    HalTranslateBusAddress
+
+    IoAssignDriveLetters
+    IoFlushAdapterBuffers
+    IoFreeAdapterChannel
+    IoFreeMapRegisters
+    IoMapTransfer
+    IoReadPartitionTable
+    IoSetPartitionInformation
+    IoWritePartitionTable
+
+    KdPortGetByte
+    KdPortInitialize
+    KdPortPollByte
+    KdPortPutByte
+    KdPortRestore
+    KdPortSave
+
+    KeFlushWriteBuffer
+    KeQueryPerformanceCounter
+    KeStallExecutionProcessor
+
+    KdComPortInUse CONSTANT
+
+    KeRaiseIrql
+    KeLowerIrql
+
+    HalCallBios
+
+    HalSweepDcache
+    HalSweepDcacheRange
+    HalSweepIcache
+    HalSweepIcacheRange
+
+    HalGetDmaAlignmentRequirement
+    HalFlushIoBuffers
+
+
+
+
+
+
+
+    HalSyncBeforeExecution
+    HalPmuCommand
+    HalPbProbe
+    HalPbCard
+    HalPbCardInterrupt
+    HalPbCardGone
+    HalPbBootDisk
+    HalPbDisk DATA
+    HalSerialPrint

@@ -1,0 +1,27 @@
+ext
+/lib/
+/tmp/
+nt/out/
+arcfw/build/
+arcfw/gccle/
+mac/build/
+__pycache__/
+# Microsoft copyright: fetched by tools/fetch-sources.sh, never commit
+nt/hal/nthal.h
+arcfw/source/ntfsboot.inc
+arcfw/source/ntfsboot4.inc
+arcfw/source/ntfsmft.inc
+arcfw/source/ntfsroot.inc
+arcfw/source/attrdef.inc
+arcfw/source/applepatch.inc
+# never commit anything from Windows NT or a Mac ROM
+*.dll
+*.sys
+*.exe
+*.lib
+*.elf
+*.bin
+*.hd
+*.img
+*.iso
+*.rom
