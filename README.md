@@ -91,7 +91,7 @@ We installed NT on a disk image in MAME and moved the result to the PowerBook. T
    - **Internal disk, started from the boot menu:** the variant of the boot menu in
      [rhapsody-pb1400](https://github.com/huppiflupp/rhapsody-pb1400) starts the firmware with key 6. This is how the real machine runs
      it, but the disk was laid out by hand; read "Shared disk" in [docs/PORTING.md](docs/PORTING.md) first.
-     A [graphical boot menu](https://github.com/huppiflupp/netbsd-pb1400/tree/main/bootmenu) can replace it.
+     A [graphical boot menu](https://github.com/huppiflupp/bootmenu-pb1400) can replace it.
 
 Use Windows NT 4.0 only in a network you trust. It has received no security updates for more than 20 years.
 
@@ -105,6 +105,19 @@ Use Windows NT 4.0 only in a network you trust. It has received no security upda
 | `tools/` | build scripts, disk, card and CD images |
 | `emulator/` | changes to MAME |
 | `docs/PORTING.md` | technical notes |
+
+## The PowerBook 1400 projects
+
+| Repository | What it is |
+|---|---|
+| [bootmenu-pb1400](https://github.com/huppiflupp/bootmenu-pb1400) | graphical boot menu that starts all of them |
+| [netbsd-pb1400](https://github.com/huppiflupp/netbsd-pb1400) | NetBSD, and the MAME driver for the PowerBook 1400 |
+| [beos-pb1400](https://github.com/huppiflupp/beos-pb1400) | BeOS R5 |
+| [rhapsody-pb1400](https://github.com/huppiflupp/rhapsody-pb1400) | Apple Rhapsody DR2 |
+| **winnt-pb1400** (this one) | Windows NT 4.0 |
+| [aros-pb1400](https://github.com/huppiflupp/aros-pb1400) | AROS |
+| [os2-pb1400](https://github.com/huppiflupp/os2-pb1400) | OS/2 Warp (PowerPC Edition) |
+| [adb-pico](https://github.com/huppiflupp/adb-pico) | Raspberry Pi Pico as an ADB keyboard, for remote control |
 
 ## Credits
 
