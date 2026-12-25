@@ -7,6 +7,8 @@ NT expects.
 On 24 December 2026 it booted to the desktop on a real PowerBook 1400cs/133 with 48 MB RAM, from the internal disk, with network
 and sound.
 
+<img src="photos/system-properties.jpg" width="360" alt="PowerBook 1400cs/133 running Windows NT 4.0; System Properties shows PowerPC 603e, PowerBook 1400 (product ID blurred)">
+
 **There is no Windows NT in this repository.** It contains only source code and instructions. You need your own Windows NT
 Workstation 4.0 CD with the `PPC` directory. Please don't ask for Microsoft files or finished disk images.
 
